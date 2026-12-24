@@ -35,7 +35,7 @@ Para usar simplemente hay que llamar a los scripts deseados directamente.
 Orden base que envolveremos:
 - **ls** -> Muestra el contenido del directorio actual en terminal.
 
-Wrapers de **este repositorio**:
+Wrappers de **este repositorio**:
 - **la** -> Funcionalidad de ls con:
 >- \+ formato de lista
 >- \+ información y permisos

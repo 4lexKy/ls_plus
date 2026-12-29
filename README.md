@@ -1,13 +1,13 @@
 [Versión 0.7.2]: #
 # ls_plus - Colección de wrappers para mejorar y acelerar el uso de ls
 
-Este repositorio contiene varios wrappers que llaman directamente a "ls" pero con configuraciones que habitualmente no se usan pero que son útiles. Para usarlas facilmente se han desarrollado estos scripts.
+Este repositorio contiene varios wrappers que llaman directamente a "ls" pero con configuraciones que habitualmente no se usan pero que son útiles. Para usarlas fácilmente se han desarrollado estos scripts.
 
 ---
 ## Estado del proyecto
-- Los scripts existentes funcionan y actualmente estan siendo usados.
+- Los scripts existentes funcionan y actualmente están siendo usados.
 - A muchos de ellos se les pueden mejorar detalles menores.
-- A medida que se necesiten nuevos se iran añadiendo y mejorando.
+- A medida que se necesiten nuevos se irán añadiendo y mejorando.
 
 ### Ficheros
 - Scripts*: la lad, laf, lap, laa, laad, laaf, laap, ll, lsd
@@ -41,12 +41,12 @@ Wrappers de **este repositorio**:
 >- \+ información y permisos
 >- \+ muestra directorios primero
 >- \+ memoria en formato humano
->- \+ muestra símbolo final segun el tipo de archivo
+>- \+ muestra símbolo final según el tipo de archivo
 >- \+ fuerza a mostrar colores
 >- \+ no muestra archivos ocultos
 - **lad** -> la pero mostrando solo los directorios (d)
 - **laf** -> la pero mostrando solo los ficheros (f)
-- **lap** -> la pero ordenado por peso (p) (la usa orden afabético)
+- **lap** -> la pero ordenado por peso (p) (la usa orden alfabético)
 
 Para ver los **archivos ocultos** con la misma información duplicar la **'a'**:
 - **laa** -> la + ocultos
@@ -56,9 +56,9 @@ Para ver los **archivos ocultos** con la misma información duplicar la **'a'**:
 
 Versiones sueltas:
 - **ll** -> Muestra solo el nombre de los archivos en formato lista
-- **lsd** -> idem a "lad" (la + muestra solo directorios)
+- **lsd** -> Ídem a "lad" (la + muestra solo directorios)
 
-Se le pueden añadir argumentos como se hace habitualmente con ls
+Se le pueden añadir argumentos como se hace habitualmente con ls.
 
 ---
 ## Recomendación
